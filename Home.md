@@ -2,7 +2,7 @@
 
 ## Things that should be fixed
 * Add separate unsigned and signed type inputs and outputs
-* Add universalize the data types sizes across architectures
+* Universalize the data types and sizes across architectures. Ex. Long may be different on x86 than on x86-64.
 
 ## Features I would like to see
 * Switch to using the standard printf formatting line
