@@ -15,5 +15,11 @@
   This should be a feature like the HASTABLE that can be optionally enabled. <br />
   Maybe use an int like 0xfee1a115e. It is supposed to the opposite of 0xfee1dead(from the Linux reboot magic value).
 * Ability to send and recv the serialized data over a socket
+* Add an iterator class for iterating through a stream of serial data packets. <br />
+  This may be tied in with the "send and recv serial data over sockets" and the "add magic number" features
+  described above. <br />
+  This would be handy when you are buffering all data from a stream and you want to use this library as the
+  primary protocol wrapper. <br />
+  The implementation already places the size field close to the front of the data for this purpose.
 * Architecture independent packed data (correct endianness)
 * Add C string type handing for convenience.
