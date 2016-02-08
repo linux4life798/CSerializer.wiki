@@ -23,3 +23,6 @@
   The implementation already places the size field close to the front of the data for this purpose.
 * Architecture independent packed data (correct endianness)
 * Add C string type handing for convenience.
+
+## Things to remember
+* Struct padding is still enabled
